@@ -5,8 +5,8 @@ import { buildEvidence, runEvolutionStoreContract } from '../testing';
 
 import { createMemorySqlExecutor, PostgresEvolutionStore } from './index';
 
-import type { SqlExecutor } from './index';
 import type { ImprovementProposal } from '../domain';
+import type { SqlExecutor } from './index';
 
 describe('PostgresEvolutionStore', () => {
   it('satisfies the evolution store contract', async () => {

@@ -9,7 +9,6 @@ import {
 } from './serialize';
 import { SQL } from './sql';
 
-import type { SqlExecutor } from './sql';
 import type {
   Evidence,
   EvidenceQuery,
@@ -19,6 +18,7 @@ import type {
   Lesson,
   LessonQuery,
 } from '../domain';
+import type { SqlExecutor } from './sql';
 
 interface PayloadRow {
   payload: string;

@@ -3,9 +3,9 @@ import { LEARN_AUTONOMY, parseAutonomy } from '../domain';
 import { draftSkillFromLesson } from './draft-skill';
 import { ingestEvidence, ingestSignal } from './ingest';
 
+import type { AutonomyLevel, AutonomyName, Evidence, Lesson } from '../domain';
 import type { SkillDraft } from './draft-skill';
 import type { IngestOptions, IngestResult, SignalContext } from './ingest';
-import type { AutonomyLevel, AutonomyName, Evidence, Lesson } from '../domain';
 
 export interface CreateLearningOptions extends IngestOptions {
   agentId: string;

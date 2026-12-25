@@ -1,8 +1,8 @@
 import { createMastraEvolution } from '../../create-mastra-evolution';
 import { constructImprovement } from '../../evaluate/construct-improvement';
 
-import type { SharedImprovementPresetOptions, SharedPresetOptions } from './types';
 import type { MastraEvolution } from '../../types';
+import type { SharedImprovementPresetOptions, SharedPresetOptions } from './types';
 import type {
   ApprovalProvider,
   AutonomyLevel,

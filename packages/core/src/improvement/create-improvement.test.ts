@@ -12,8 +12,8 @@ import {
 import { createImprovement } from './create-improvement';
 import { defaultEnterprisePromotionPolicy, defaultHobbyPromotionPolicy } from './policies';
 
-import type { CreateImprovementOptions } from './create-improvement';
 import type { ImprovementEvaluation, ImprovementProposal, Lesson } from '../domain';
+import type { CreateImprovementOptions } from './create-improvement';
 
 const AGENT_ID = 'analytics-agent';
 const NOW = new Date('2026-08-31T00:00:00.000Z');
