@@ -4,11 +4,3 @@
 [[IgnoredVulns]]
 id = "GHSA-866g-f22w-33x8"
 reason = "@mastra/core pins the AI SDK v5 alias to @ai-sdk/provider-utils@3.0.30; the 3.x line has no patch (CVE-2026-8769). Track mastra-ai/mastra#22592. This repo's 4.x/5.x copies are already past the advisory floor."
-
-[[IgnoredVulns]]
-id = "GHSA-c859-jr93-m5j4"
-reason = "minimatch 11.x clears this advisory but breaks eslint-plugin-import-x (requires minimatch.makeRe). Pinned to minimatch 10.2.6 for ESLint CI."
-
-[[IgnoredVulns]]
-id = "GHSA-g3hv-75wg-m249"
-reason = "Same minimatch 10.x pin as GHSA-c859-jr93-m5j4; minimatch 11 is incompatible with eslint-plugin-import-x."

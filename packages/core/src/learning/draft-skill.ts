@@ -1,7 +1,7 @@
 import { createTemplateSkillAuthor } from './skill-author';
 
-import type { SkillDraft } from './skill-author';
 import type { Lesson } from '../domain';
+import type { SkillDraft } from './skill-author';
 
 export type { SkillDraft } from './skill-author';
 export { validateSkillName } from '../skill-name';
